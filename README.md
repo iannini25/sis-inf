@@ -16,7 +16,7 @@
 Nuestra comunidad en cifras: el software libre que construimos juntos, docentes y estudiantes.
 
 <!-- auto:cifras -->
-<p align="center"><img src="https://img.shields.io/badge/Proyectos-6-blue" alt="Proyectos: 6"> <img src="https://img.shields.io/badge/Estrellas-17-blue" alt="Estrellas: 17"> <img src="https://img.shields.io/badge/Forks-473-blue" alt="Forks: 473"> <img src="https://img.shields.io/badge/Colaboradores-114-blue" alt="Colaboradores: 114"> <img src="https://img.shields.io/badge/Aportes-4339-blue" alt="Aportes: 4339"></p>
+<p align="center"><img src="https://img.shields.io/badge/Proyectos-6-blue" alt="Proyectos: 6"> <img src="https://img.shields.io/badge/Estrellas-17-blue" alt="Estrellas: 17"> <img src="https://img.shields.io/badge/Forks-474-blue" alt="Forks: 474"> <img src="https://img.shields.io/badge/Colaboradores-114-blue" alt="Colaboradores: 114"> <img src="https://img.shields.io/badge/Aportes-4339-blue" alt="Aportes: 4339"></p>
 <!-- /auto:cifras -->
 <!-- /seccion:cifras -->
 
@@ -53,12 +53,12 @@ La lista de proyectos se actualiza automáticamente.
 <!-- auto:proyectos -->
 | Proyecto | Descripción | Lenguaje | Licencia | ⭐ | 🍴 | Actualizado (AAAA-MM-DD) |
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
-| [ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric) | Librería de métodos numéricos | JavaScript | MIT | 2 | 87 | 2026-12-15 |
-| [ChuspaSocial](https://github.com/sis-inf/ChuspaSocial) | Plugin de Moodle que integra funcionalidades de red social (muros, perfiles, etc.) y un marketplace para la compra, venta y subasta de libros. | PHP | GPL-3.0 | 2 | 66 | 2026-12-12 |
+| [ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric) | Librería de métodos numéricos | JavaScript | MIT | 2 | 86 | 2026-12-15 |
+| [ChuspaSocial](https://github.com/sis-inf/ChuspaSocial) | Plugin de Moodle que integra funcionalidades de red social (muros, perfiles, etc.) y un marketplace para la compra, venta y subasta de libros. | PHP | GPL-3.0 | 2 | 67 | 2026-12-12 |
 | [ChuspaDB](https://github.com/sis-inf/ChuspaDB) | Gestor de base de datos | Java | MIT | 4 | 85 | 2026-12-12 |
 | [ChuspaPulse](https://github.com/sis-inf/ChuspaPulse) | Monitor de infraestructura ligero | C++ | MIT | 4 | 95 | 2026-12-12 |
 | [ChuspaCalc](https://github.com/sis-inf/ChuspaCalc) | Suite de herramientas para ingeniería | Python | MIT | 5 | 106 | 2026-12-12 |
-| [ChuspaOlimpiada](https://github.com/sis-inf/ChuspaOlimpiada) | Gestión de Inscripciones para Olimpiada Científica de la FNI | — | MIT | 0 | 34 | 2026-12-09 |
+| [ChuspaOlimpiada](https://github.com/sis-inf/ChuspaOlimpiada) | Gestión de Inscripciones para Olimpiada Científica de la FNI | — | MIT | 0 | 35 | 2026-12-09 |
 <!-- /auto:proyectos -->
 <!-- /seccion:proyectos -->
 
